@@ -1,1 +1,1 @@
-`current_date= today`
+`current_date=today`
