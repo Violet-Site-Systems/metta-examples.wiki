@@ -1,1 +1,1 @@
-`r format(Sys.Date(), "%Y-%m-%d")` 
+`format(Sys.Date(), "%Y-%m-%d")` 
