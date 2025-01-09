@@ -1,4 +1,4 @@
 ### * Repo Log
 ### * Scope
 ### * Project
-### * Home
+### *[Home](https://github.com/Violet-Site-Systems/metta-examples/wiki)
