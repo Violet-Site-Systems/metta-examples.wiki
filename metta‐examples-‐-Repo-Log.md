@@ -1,1 +1,1 @@
-`current_date=today`
+`r format(Sys.Date(), "%Y-%m-%d")` 
