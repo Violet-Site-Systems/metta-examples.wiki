@@ -2,3 +2,6 @@
 
 Installed dependencies for repo to run virtually online
 [![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
+
+Attempting to install Python3.10 using Github Workflow but getting this error:  
+[![Python Package using Conda](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
