@@ -22,7 +22,17 @@ But still having issues of Run Workflow button not appearing and only lint8 work
 (NOTE:  Here is the error at the bottom of the WorkFlow Actions page:
 1 error
 [Error](https://github.com/Violet-Site-Systems/metta-examples/actions/runs/12702683631/workflow)
-No event triggers defined in `on`)
+No event triggers defined in `on`)  but in the file,  python-package-conda.ym there is an on:  trigger -- 
+
+'on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+   workflow_dispatch:
+'
 
 [![.github/workflows/python-package-conda.yml](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
 
