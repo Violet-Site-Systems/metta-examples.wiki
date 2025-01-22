@@ -39,3 +39,6 @@ No event triggers defined in `on`)  but in the file,  python-package-conda.ym th
 01/22/2025
 Updating Workfow File to correct paths, but encountering more issues 
 [![.github/workflows/python-package-conda.yml](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
+
+Updated to correct path and Workflow is working now: 
+[![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
