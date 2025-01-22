@@ -13,10 +13,6 @@ Attempting to install Python3.10 using Github Workflow but getting this error:
 Installed CodeQL to help idenitify code instabilities
 [![CodeQL](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/github-code-scanning/codeql)
 
-01/22/2025
-Updating Workfow File to correct paths, but encountering more issues 
-[![.github/workflows/python-package-conda.yml](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
-
 01/09/2024
 
 [![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
@@ -40,3 +36,6 @@ No event triggers defined in `on`)  but in the file,  python-package-conda.ym th
 
 [![.github/workflows/python-package-conda.yml](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
 
+01/22/2025
+Updating Workfow File to correct paths, but encountering more issues 
+[![.github/workflows/python-package-conda.yml](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
