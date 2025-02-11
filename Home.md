@@ -42,3 +42,6 @@ Updating Workfow File to correct paths, but encountering more issues
 
 Updated to correct path and Workflow is working now: 
 [![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
+
+02/11/2025
+[![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
