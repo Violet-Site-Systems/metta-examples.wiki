@@ -45,3 +45,7 @@ Updated to correct path and Workflow is working now:
 
 02/11/2025
 [![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
+
+04/04/2025
+Corrected small syntax mistake and workflow for updating dependencies runs now.
+[![Lint](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/lint.yml)
