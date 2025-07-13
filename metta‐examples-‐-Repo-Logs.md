@@ -1,0 +1,1 @@
+07/12/2025 - Workflow still not running right  [![Python Package using Conda](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Violet-Site-Systems/metta-examples/actions/workflows/python-package-conda.yml)
